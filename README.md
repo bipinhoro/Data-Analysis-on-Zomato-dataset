@@ -16,7 +16,7 @@ The goal is to **clean the data, analyze patterns, and uncover insights** using 
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🛠️ Tools
 
 * **Python**
 * **Jupyter Notebook**
@@ -69,36 +69,6 @@ The goal is to **clean the data, analyze patterns, and uncover insights** using 
 * Highlighted dominant categories and distributions
 * Detected potential issues such as skewness and outliers
 * Provided meaningful insights for decision-making
-
----
-
-## ▶️ How to Run
-
-1. Clone the repository:
-
-```bash
-git clone <your-repo-link>
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd project-folder
-```
-
-3. Install required libraries:
-
-```bash
-pip install pandas numpy matplotlib seaborn jupyter
-```
-
-4. Open Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Run the notebook file step by step
 
 ---
 
